@@ -87,3 +87,6 @@ If the output Dockerfile is producing unnecessary directory hopping, check the `
 * **Layer Flattening:** The Assembler automatically groups stage environment variables into a single `ENV` line with `\` breaks to minimize Docker layer metadata.
 * **Zero-Waste:** If the Orchestrator detects a payload with no compilation steps (e.g., only `apt` packages), it bypasses the multi-stage logic and generates a single-stage runtime image to save build time.
 * **BuildKit First:** All output enforces `# syntax=docker/dockerfile:1.4` to ensure modern caching mechanisms work flawlessly.
+
+---
+**System Architecture Nodes:** [[projects/cloud-ide/index|Root Hub]] | [[projects/cloud-ide/frontend|Frontend]] | [[projects/cloud-ide/backend|Backend]] | [[projects/cloud-ide/opensandbox|OpenSandbox]] | [[projects/cloud-ide/pipeline|Pipeline]]

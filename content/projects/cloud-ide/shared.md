@@ -27,3 +27,6 @@ Typically, this package should only contain type definitions and zero runtime de
 # From the root directory
 npm install zod -w shared
 ```
+
+---
+**System Architecture Nodes:** [[projects/cloud-ide/index|Root Hub]] | [[projects/cloud-ide/frontend|Frontend]] | [[projects/cloud-ide/backend|Backend]] | [[projects/cloud-ide/opensandbox|OpenSandbox]] | [[projects/cloud-ide/pipeline|Pipeline]]

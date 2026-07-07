@@ -79,3 +79,6 @@ opensandbox-server --config .sandbox.toml
 
 **Requirements:** * Docker Desktop must be running.
 * Python 3.8+ must be installed.
+
+---
+**System Architecture Nodes:** [[projects/cloud-ide/index|Root Hub]] | [[projects/cloud-ide/frontend|Frontend]] | [[projects/cloud-ide/backend|Backend]] | [[projects/cloud-ide/opensandbox|OpenSandbox]] | [[projects/cloud-ide/pipeline|Pipeline]]

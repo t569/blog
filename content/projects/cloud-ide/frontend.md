@@ -32,3 +32,7 @@ The frontend naturally consumes types from our sibling shared workspace. If you 
 
 1.  Press **Ctrl + Shift + P** (or **Cmd + Shift + P**)
 2.  Select **TypeScript: Restart TS server**
+
+
+---
+**System Architecture Nodes:** [[projects/cloud-ide/index|Root Hub]] | [[projects/cloud-ide/frontend|Frontend]] | [[projects/cloud-ide/backend|Backend]] | [[projects/cloud-ide/opensandbox|OpenSandbox]] | [[projects/cloud-ide/pipeline|Pipeline]]
